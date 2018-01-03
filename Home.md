@@ -31,18 +31,18 @@ _It routinely provides:_
 
 _Type the command make to generate the executable “OLEDsearch.exe”. Then selected one of the script file to proceed the GA evolutionary search_
 
-•	./OLEDcleanrun: This script will clean the exist database and clean the previous calculated results than run an initial OLED-GA search
+•	**./OLEDcleanrun**: This script will clean the exist database and clean the previous calculated results than run an initial OLED-GA search
 
-•	./OLEDrunrestart:  This script will keep the exist database and moved the previous calculated results to the directory (OLED-GA/OLEDdata)
+•	**./OLEDrunrestart**:  This script will keep the exist database and moved the previous calculated results to the directory (OLED-GA/OLEDdata)
 
 
 ## 3.	MOLECULAR FRAGMENT LIBRARY
 
-•	OLED-GA/lib/Seed: Setup the seeds in this directory for building the molecules
+•	**OLED-GA/lib/Seed**: Setup the seeds in this directory for building the molecules
 
-•	OLED-GA/lib/Reg: Setup the functional fragments for the 1st and 2nd molecular segment in this directory for building the molecules
+•	**OLED-GA/lib/Reg**: Setup the functional fragments for the 1st and 2nd molecular segment in this directory for building the molecules
 
-•	OLED-GA/lib/Cap: Setup the capping fragments to form the final molecular segment in this directory for building the molecules
+•	**OLED-GA/lib/Cap**: Setup the capping fragments to form the final molecular segment in this directory for building the molecules
 
 
 ## 4.	DETAILE DESCRIPTION OF PROGRAM OPTIONS
@@ -55,17 +55,17 @@ _All the initial parameters for OLED-GA evolutionary search are divided into sev
 
 $S-Generator block 
 
-Mode (integer): It specifies the type of GA scientific search. #1 is for OLED, #2 is   
+**Mode (integer)**: It specifies the type of GA scientific search. #1 is for OLED, #2 is   
            for Transition metal catalytic search, #3 is for chain-like molecule. 
 
 Default value: There is no default. But only #1 is work for this version.
 
-Layers (integer): It specifies the how many molecular segments for OLED 
+**Layers (integer)**: It specifies the how many molecular segments for OLED 
           molecular generation. Ex. #3 means the structure will be generated from a 
           seed and connect 3 molecular segments. 
 Default value: There is a limitation for building layers. Minimum is 3 and maximum is 4.
 
-Library (string): It defined the directory of molecular building blocks. 
+**Library (string)**: It defined the directory of molecular building blocks. 
 Default value: There is no default.
 
 Best_Restart (logical): If it set to “on” then the program will read the database and 

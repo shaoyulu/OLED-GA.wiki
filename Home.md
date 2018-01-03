@@ -1,6 +1,4 @@
-# USER’S GUIDE
-
-# OLED-GA Program
+# OLED-GA Program (USER’S GUIDE)
 
 ## 1.	INTRODUCTION
 
@@ -47,11 +45,11 @@
 •	OLED-GA/lib/Cap: Setup the capping fragments to form the final molecular segment in this directory for building the molecules
 
 
-**4.	DETAILE DESCRIPTION OF PROGRAM OPTIONS**
+## 4.	DETAILE DESCRIPTION OF PROGRAM OPTIONS
 
 **Here follows a description of the variables that you can define in OLED-GA input file. There are two essential input files (saved in /OLED-GA/inp) need to be prepared before OLED-GA search. (ga.inp and mopac.inp)**
 
-4.1	GA evolutionary search parameters (OLED-GA/inp/ga.inp)
+## 4.1	GA evolutionary search parameters (OLED-GA/inp/ga.inp)
 
 **All the initial parameters for OLED-GA evolutionary search are divided into several parts. Complex input data structures are called blocks and are placed between “$block label” and a “$block label END”. There are three divided blocks in OLED-GA program, that are, $S-Generator, $Fitness, $GA.**
 

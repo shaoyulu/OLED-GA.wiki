@@ -2,7 +2,7 @@
 
 ## 1.	INTRODUCTION
 
-**This Reference Manual contains descriptions of all input, output and execution features of OLED-GA program. OLED-GA is both an evolutionary search and its computer program implementation, to perform electronic structure calculations of organic molecules to predict the high-performance multiple OLED device. Its main characteristics are:**
+_This Reference Manual contains descriptions of all input, output and execution features of OLED-GA program. OLED-GA is both an evolutionary search and its computer program implementation, to perform electronic structure calculations of organic molecules to predict the high-performance multiple OLED device. Its main characteristics are:_
 
 •	It contains different kinds of selection methods, such as, roulette wheel selection (RWS), the stochastic universal sampling (SUS), the linear rank selection (L_Rank), the exponential rank selection (E_Rank), the tournament selection (Tournament).
 
@@ -12,7 +12,7 @@
  
 •	It is written in C++
 
-**It routinely provides:**
+_It routinely provides:_
 
 •	Total energy and orbital energies.
 
@@ -29,7 +29,7 @@
 
 ## 2.	COMPILATION
 
-**Type the command make to generate the executable “OLEDsearch.exe”. Then selected one of the script file to proceed the GA evolutionary search**
+_Type the command make to generate the executable “OLEDsearch.exe”. Then selected one of the script file to proceed the GA evolutionary search_
 
 •	./OLEDcleanrun: This script will clean the exist database and clean the previous calculated results than run an initial OLED-GA search
 
@@ -47,11 +47,11 @@
 
 ## 4.	DETAILE DESCRIPTION OF PROGRAM OPTIONS
 
-**Here follows a description of the variables that you can define in OLED-GA input file. There are two essential input files (saved in /OLED-GA/inp) need to be prepared before OLED-GA search. (ga.inp and mopac.inp)**
+_Here follows a description of the variables that you can define in OLED-GA input file. There are two essential input files (saved in /OLED-GA/inp) need to be prepared before OLED-GA search. (ga.inp and mopac.inp)_
 
 ## 4.1	GA evolutionary search parameters (OLED-GA/inp/ga.inp)
 
-**All the initial parameters for OLED-GA evolutionary search are divided into several parts. Complex input data structures are called blocks and are placed between “$block label” and a “$block label END”. There are three divided blocks in OLED-GA program, that are, $S-Generator, $Fitness, $GA.**
+_All the initial parameters for OLED-GA evolutionary search are divided into several parts. Complex input data structures are called blocks and are placed between “$block label” and a “$block label END”. There are three divided blocks in OLED-GA program, that are, $S-Generator, $Fitness, $GA._
 
 $S-Generator block 
 
